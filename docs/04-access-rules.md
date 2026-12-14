@@ -20,4 +20,5 @@ Branch users also see the month folders above their branch (for example `Month /
 Other rules:
 - Users set their full name at first login. It then locks, except for super admins.
 - Super admins cannot delete themselves. Only the account named `manager` can delete another super admin.
+- A folder named after a branch cannot be created or renamed inside another branch folder, and a folder that holds a branch folder cannot take a branch name. Otherwise the outer branch would see the inner branch's files (this happened on 3 Dec 2026: `DECEMBER 2026 / TAGUM / ZAMBOANGA`; fixed on 14 Dec).
 - Allowed file types: pdf, png, jpg, jpeg, doc, docx, xls, xlsx, zip, rar, 7z, csv, txt.
